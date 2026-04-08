@@ -13,6 +13,10 @@ while True:
     led.toggle()
     sleep(1) # sleep 1sec
 ```
+<p align="center">
+<img width="400" src="images/605.png" />
+</p>
+緑色の▶︎ボタンを押してプログラムを実行します。
 
 1秒ごとに、写真の赤丸の位置にあるLEDが点灯・消灯を繰り返します。
 
